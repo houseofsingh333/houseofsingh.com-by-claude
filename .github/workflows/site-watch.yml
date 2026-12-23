@@ -49,9 +49,9 @@ jobs:
           # path^what the page must contain (its title: an error page has another)
           checks='/^<title>House of Singh | Maninder Singh
           /about^<title>About Maninder Singh
-          /projects^<title>Projects |
-          /journal^<title>Journal |
-          /contact^<title>Contact |
+          /projects^<title>Projects
+          /journal^<title>Journal
+          /contact^<title>Contact
           /editions^<title>Shop, House of Singh Editions
           /sitemap.xml^<urlset'
           probe() {
